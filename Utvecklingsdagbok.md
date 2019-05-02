@@ -27,3 +27,13 @@ Jag hade ett problem först med att länka en av mina nyheter till en separat si
 
 Vad skall jag göra nästa gång? 
 Nästa gång hade jag tänkt bli klar med min separata nyhetssida och förhoppningsvis hinna börja på en ny delsida. 
+
+2/5-2019
+Vad gick bra?
+Idag lyckades jag med att bli klar med min delsida som är en nyhet som handlar om Abel. Jag har dessutom fixat min "sportnyhetssida" där jag har gjort tre stycken sportnyheter, jag lyckades bli helt klar med den och optimera bilderna till både mobil och desktop.
+
+Vad gick mindre bra?
+Jag stötte på ett problem när jag skulle göra min footer, texten betedde sig inte som jag ville, all min text kom under varandra i min footer hela tiden vilket jag inte ville utan jag ville att de skulle vara uppdelade i tre stycken kolumner. Då visade Mr. David mig align-self, som gjorde att min text gjorde som jag ville. Dock är det i nuläget ett stort mellanrum mellan två av mina kolumner, jag vill att de ska ligga högst upp i min footer och just nu ligger det nästan i mitten.
+
+Vad skall jag göra nästa gång?
+Nästa gång ska jag lyckas få till en fin footer, jag skall även göra en "premiumsida" som man trycker på ifall man skulle vilja köpa premium på sidan. Sen är jag nog helt klar.
