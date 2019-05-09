@@ -37,3 +37,10 @@ Jag stötte på ett problem när jag skulle göra min footer, texten betedde sig
 
 Vad skall jag göra nästa gång?
 Nästa gång ska jag lyckas få till en fin footer, jag skall även göra en "premiumsida" som man trycker på ifall man skulle vilja köpa premium på sidan. Sen är jag nog helt klar.
+
+9/5-19
+Vad gick bra?
+Idag lyckades jag att bli klar med hela min sida. Alla delsidor fungerar och är kopplade till varandra. Jag lyckades få min footer som jag ville och jag blev även klar med min premiumsida.
+
+Vad gick mindre bra?
+Min footer. Sist visade du mig align-self som gjorde att texten i min footer hamnade i tre kolumner och texten kom under varandra precis som jag ville. Som jag nämnde sist blev det ett stort mellanrum i två av mina kolumner och detta var inget jag visste hur man löste med "align-self" då jag aldrig tidigare har använt det. Jag valde då att ta bort det och istället använda mig av grid (eftersom jag vet hur grid fungerar) och göra tre stycken kolumner på 1fr stora och sedan ta flex-direction: column. Texten hamnade då precis som jag ville och min footer blev klar.
